@@ -2,7 +2,8 @@ vendor: fitbit
 format: csv
 version: "1.1.0"
 title: Fitbit CSV sample package
-description: Synthetic Fitbit-style CSV exports for W4H demos and importer tests.
+# Select importer… reads this description for Sample package rows (not the importer catalog summary).
+description: Fitbit CSV sample — synthetic heart rate, calories, weight, and subjects for a quick load.
 importer_repo: https://github.com/USC-InfoLab/w4h-sample-fitbit-csv-importer
 
 # The sample importer posts each signal `description`, `columns` (including
